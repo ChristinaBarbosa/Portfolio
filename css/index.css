@@ -595,3 +595,85 @@ button:hover {
     transform: scale(1.2);
     transition: .3s ease-in-out;
 }
+
+
+/* All Projects: four-category navigation dropdown */
+.portfolio-menu-category {
+    color: #3c3c3c;
+    display: inline-block;
+    font-weight: 600;
+}
+.portfolio-menu-category:hover,
+.portfolio-menu-category:focus {
+    color: #3c3c3c;
+    text-decoration: underline;
+}
+@media screen and (min-width: 1000px) {
+    #main-bar .dropdown-menu.show {
+        visibility: visible;
+        opacity: 1;
+    }
+    #main-bar .dropdown-menu {
+        top: 100%;
+    }
+}
+@media screen and (max-width: 991.98px) {
+    #main-bar .navbar-collapse.show {
+        max-height: 78vh;
+        overflow-y: auto;
+    }
+}
+
+/* Category filters inspired by the reference portfolio.
+   The existing Bootstrap 4 project layout stays unchanged. */
+.portfolio-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    padding: 30px 0 24px;
+}
+.portfolio-tab {
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+    text-transform: uppercase;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 5px 2px;
+    cursor: pointer;
+}
+.portfolio-tab[aria-pressed="false"] { opacity: .65; }
+.portfolio-tab[aria-pressed="true"] { border-bottom-color: currentColor; }
+.portfolio-tab:hover { opacity: 1; }
+.portfolio-tab:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.portfolio-tabs[hidden], #portfolio-grid > [hidden], #portfolio-empty[hidden] { display: none !important; }
+#portfolio-empty { padding: 40px 15px; text-align: center; }
+#portfolio-grid .portfolio-item.is-entering { animation: portfolio-reveal .28s ease-out both; }
+@keyframes portfolio-reveal {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+    #portfolio-grid .portfolio-item.is-entering { animation: none; }
+}
+@media (max-width: 575.98px) {
+    .portfolio-tabs { gap: 6px 14px; padding: 22px 0 18px; }
+    .portfolio-tab { font-size: .875rem; }
+}
+
+/* Keep the filters legible against the white page despite the global button rules. */
+.portfolio-tabs .portfolio-tab,
+.portfolio-tabs .portfolio-tab:hover,
+.portfolio-tabs .portfolio-tab:focus {
+    color: #3c3c3c !important;
+    text-decoration: none !important;
+    font-weight: 700;
+}
+.portfolio-tabs .portfolio-tab[aria-pressed="true"] {
+    color: #3c3c3c !important;
+    opacity: 1;
+}

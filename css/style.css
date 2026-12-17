@@ -580,3 +580,31 @@ button:hover {
     transform: scale(1.2);
     transition: .3s ease-in-out;
 }
+
+
+/* All Projects: four-category navigation dropdown */
+.portfolio-menu-category {
+    color: #3c3c3c;
+    display: inline-block;
+    font-weight: 600;
+}
+.portfolio-menu-category:hover,
+.portfolio-menu-category:focus {
+    color: #3c3c3c;
+    text-decoration: underline;
+}
+@media screen and (min-width: 1000px) {
+    #main-bar .dropdown-menu.show {
+        visibility: visible;
+        opacity: 1;
+    }
+    #main-bar .dropdown-menu {
+        top: 100%;
+    }
+}
+@media screen and (max-width: 991.98px) {
+    #main-bar .navbar-collapse.show {
+        max-height: 78vh;
+        overflow-y: auto;
+    }
+}
