@@ -15,8 +15,6 @@
 <!--Favicon-->
 <link rel="icon" href="img/Logo.png">
 	  
-</head>
-
     <style>
         
         /* Image Columns */
@@ -127,11 +125,13 @@
             opacity:1;
         }
     
+
     </style>
+</head>
 
 	
 <!-- Responsive Navbar -->
-<body>
+<body id="top">
     <header class="sticky-top bkg-light-grey">
         <!-- Replace this part with the navigation bar from the second HTML code -->
         <nav class="navbar navbar-expand-lg col-xl-12 navbar-light bg-light" id="main-bar">
@@ -154,35 +154,32 @@
                 </div>
             </div>
 
-            <div class="navbar-collapse flex-grow-1 text-right text-black" id="navbarSupportedContent">
+            <div class="collapse navbar-collapse flex-grow-1 text-right text-black" id="navbarSupportedContent">
                 <ul class="navbar-nav ml-auto flex-nowrap">
                     <li class="nav-item">
                         <a class="nav-link text-uppercase" href="index.html">Home</a>
                     </li>
 
-                    <li class="nav-item dropdown">
-                        <a class="nav-link text-uppercase" target="blank" href="img/ChristinaBarbosa_Resume_2022.pdf"
-                            id="navbarDropdown" role="button" aria-haspopup="true" aria-expanded="false">Resume</a>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" target="blank" href="img/ChristinaBarbosa_Resume_2022.pdf">Resume</a>
                     </li>
 
-                    <li class="nav-item dropdown">
-                        <a class="nav-link text-uppercase" href="about.html" id="navbarDropdown" role="button" aria-haspopup="true"
-                            aria-expanded="false">About</a>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="about.html">About</a>
                     </li>
 
-                    <li class="nav-item dropdown">
-                        <a class="nav-link text-uppercase" href="mailto:christinalbarbosa@gmail.com" id="navbarDropdown"
-                            role="button" aria-haspopup="true" aria-expanded="false">Contact</a>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="mailto:christinalbarbosa@gmail.com">Contact</a>
                     </li>
 
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle text-uppercase" href="#" id="navbarDropdown" role="button"
-                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Projects</a>
+                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">All Projects</a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <div class="container col-xl-12">
-                                <div class="row col-xl-12">
-                                    <div class="col-md-4 col-xl-3">
-                                        <span class="text-uppercase text-black">UX/UI Design</span>
+                            <div class="container-fluid">
+                                <div class="row mx-0">
+                                    <div class="col-md-6 col-lg-3 mb-3">
+                                        <a class="text-uppercase text-black portfolio-menu-category" href="index.html#portfolio-ux-ui" data-portfolio-filter="ux-ui">UX/UI Design</a>
                                         <ul class="nav flex-column">
                                             <li class="nav-item">
                                                 <a class="nav-link" href="casestudy2.html">Homeland Security</a>
@@ -196,8 +193,8 @@
                                         </ul>
                                     </div>
                                     <!-- /.col-md-4  -->
-                                    <div class="col-md-4 offset-xl-0 col-xl-3">
-                                        <span class="text-uppercase text-black">Graphic Design</span>
+                                    <div class="col-md-6 col-lg-3 mb-3">
+                                        <a class="text-uppercase text-black portfolio-menu-category" href="index.html#portfolio-graphic-design" data-portfolio-filter="graphic-design">Graphic Design</a>
                                         <ul class="nav flex-column">
                                             <li class="nav-item">
                                                 <a class="nav-link" href="graphicdesign.html">Rayito De Sol</a>
@@ -210,7 +207,18 @@
                                             </li>
                                         </ul>
                                     </div>
-                                    <!-- /.col-md-4  -->
+                                    <div class="col-md-6 col-lg-3 mb-3">
+                                        <a class="text-uppercase text-black portfolio-menu-category" href="index.html#portfolio-illustration" data-portfolio-filter="illustration">Illustration</a>
+                                        <ul class="nav flex-column">
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="graphicdesign5.html">Alice's Adventures in Wonderland</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3 mb-3">
+                                        <a class="text-uppercase text-black portfolio-menu-category" href="index.html#portfolio-customizations" data-portfolio-filter="customizations">Customizations</a>
+                                        <!-- Add individual customizations project links here when available. -->
+                                    </div>
                                 </div>
                             </div>
                             <!--  /.container  -->
@@ -222,9 +230,9 @@
     </header>
 <!-- End of Header-->
 <!--Banner-->
-	<div class="row d-flex align-items-center justify-content-center bkg-light-grey bkg">
+	<div class="row mx-0 d-flex align-items-center justify-content-center bkg-light-grey bkg">
 	<div class="container my-0 py-0 px-0" style="width: 100%">
-        <div class="row d-flex align-items-center">
+        <div class="row mx-0 d-flex align-items-center">
             <div class="col-12 order-2 col-lg-6 order-lg-1 order-xl-1 py-0 px-0">
             <p class="text-center"><img class="img-fluid" src="img/IMG_9971.png" alt="Christina Barbosa" width="90%"></p>
             </div>
@@ -238,17 +246,22 @@
     </div>
     </div>
 	
-<!--Text-->	
- <div class="container px-5">
-                <div class="row gx-5 justify-content-center">
-    <h3 class="font-weight-bold text-uppercase" style="padding-bottom:20px; padding-top:30px;">Projects</h3>
-  </div>
-</div>	
-	
-<!--Row One-->	
-<div class="container">
-    <div class="row">
-        <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+<!-- Portfolio category filters below the banner -->
+<section id="portfolio-projects" class="container" aria-label="Portfolio projects">
+    <div class="portfolio-tabs" role="group" aria-label="Filter projects by category" hidden>
+        <button class="portfolio-tab" type="button" data-filter="all" aria-controls="portfolio-grid" aria-pressed="true">All Projects</button>
+        <button class="portfolio-tab" type="button" data-filter="ux-ui" aria-controls="portfolio-grid" aria-pressed="false">UX/UI Design</button>
+        <button class="portfolio-tab" type="button" data-filter="graphic-design" aria-controls="portfolio-grid" aria-pressed="false">Graphic Design</button>
+        <button class="portfolio-tab" type="button" data-filter="illustration" aria-controls="portfolio-grid" aria-pressed="false">Illustration</button>
+        <button class="portfolio-tab" type="button" data-filter="customizations" aria-controls="portfolio-grid" aria-pressed="false">Customizations</button>
+    </div>
+    <noscript><h3 class="font-weight-bold text-center text-uppercase my-4">Projects</h3></noscript>
+    <p id="portfolio-status" class="sr-only" role="status" aria-live="polite"></p>
+    <!-- Add space-separated categories to data-category on each project card.
+         Example: data-category="graphic-design illustration". -->
+    <div class="row" id="portfolio-grid">
+
+        <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="ux-ui" style="padding-bottom:30px;">
           <div class="col1 p-0 my-0 ml-6">
                 <div class="hovtxt p-5 text-center text-light">
 					<a href="casestudy3.html" class="link-content-wrapper text-white">
@@ -265,7 +278,7 @@
             </div>            
         </div>
 		
-        <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+        <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="graphic-design" style="padding-bottom:30px;">
             <div class="col2 p-0 m-0 my-0 mr-6">
                 <div class="hovtxt p-5 text-center text-light">
                    <a href="graphicdesign3.html" class="link-content-wrapper text-white">
@@ -283,7 +296,7 @@
             </div>            
         </div>
 <!--Row Two-->		
-      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="graphic-design" style="padding-bottom:30px;">
             <div class="col3 p-0 m-0 my-0 ml-6">
                 <div class="hovtxt p-5 text-center text-light">
                     <a href="casestudy2.html" class="link-content-wrapper text-white">
@@ -301,7 +314,7 @@
             </div>            
         </div>
 		
-      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="graphic-design" style="padding-bottom:30px;">
             <div class="col4 p-0 m-0 my-0 mr-6">
                 <div class="hovtxt p-5 text-center text-light">
                     <a href="graphicdesign.html" class="link-content-wrapper text-white">
@@ -319,7 +332,7 @@
             </div>            
         </div>
 <!--Row Three-->		
-      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="graphic-design" style="padding-bottom:30px;">
         <div class="col5 p-0 m-0 my-0 ml-6">
                 <div class="hovtxt p-5 text-center text-light">
                     <a href="graphicdesign2.html" class="link-content-wrapper text-white">
@@ -337,7 +350,7 @@
         </div>            
       </div>
 		
-      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="ux-ui" style="padding-bottom:30px;">
         <div class="col6 p-0 m-0 my-0 mr-6">
                 <div class="hovtxt p-5 text-center text-light">
                     <a href="casestudy.html" class="link-content-wrapper text-white">
@@ -354,7 +367,7 @@
         </div>            
       </div>
 <!--Row Five-->
-<div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+<div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="graphic-design" style="padding-bottom:30px;">
     <div class="col9 p-0 m-0 my-0 ml-6">
         <div class="hovtxt p-5 text-center text-light">
             <a href="project9.html" class="link-content-wrapper text-white">
@@ -372,7 +385,7 @@
     </div>
 </div>
 
-<div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+<div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="ux-ui" style="padding-bottom:30px;">
     <div class="col10 p-0 m-0 my-0 mr-6">
         <div class="hovtxt p-5 text-center text-light">
            <a href="casestudy2.html" class="link-content-wrapper text-white">
@@ -389,7 +402,7 @@
     </div>
 </div>
 <!--Row Four-->		
-      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="graphic-design" style="padding-bottom:30px;">
             <div class="col7 p-0 m-0 my-0 ml-6">
                 <div class="hovtxt p-5 text-center text-light">
                     <a href="graphicdesign4.html" class="link-content-wrapper text-white">
@@ -407,7 +420,7 @@
         </div>            
       </div>
 		
-      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6" style="padding-bottom:30px;">
+      <div class="col-xs-12 col-sm-12 col-md-4 col-lg-6 portfolio-item" data-category="illustration" style="padding-bottom:30px;">
             <div class="col8 p-0 m-0 my-0 mr-6">
                 <div class="hovtxt p-5 text-center text-light">
                     <a href="graphicdesign5.html" class="link-content-wrapper text-white">
@@ -424,10 +437,10 @@
 				<a href="graphicdesign5.html" class="link-primary">View Work</a>
         </div>            
       </div>	
-<!--Row End-->		
-  </div>
-</div>    	
-	
+
+    </div>
+    <p id="portfolio-empty" hidden>No projects in this category yet.</p>
+</section>
 
  <!--Connect-->
     <div class="container-fluid">
@@ -439,8 +452,8 @@
           </div>
         </div>
         <!--Back to Top-->
-        <div class="row fixed-bottom my-3">
-            <div class="col-1 offset-10 offset-sm-11 offset-md-11 offset-lg-11 offset-xl-11">
+        <div class="fixed-bottom my-3 portfolio-back-to-top">
+            <div class="d-flex justify-content-end pr-3">
                 <a href="#top" class="scroll text-right" title="Click arrow to return on the top page">
                     <p class="scroll-arrow text-center mb-1 py-1 px-2">^</p>
                 </a>
@@ -453,5 +466,94 @@
     <!-- Include all compiled plugins (below), or include individual files as needed -->
     <script src="js/popper.min.js"></script>
     <script src="js/bootstrap-4.4.1.js"></script>
+    <script>
+    // Filter one responsive gallery without importing the template's Isotope,
+    // Bootstrap 5, or other dependencies into this Bootstrap 4 website.
+    (function () {
+        var filters = document.querySelector('.portfolio-tabs');
+        var grid = document.getElementById('portfolio-grid');
+        var buttons = Array.from(filters.querySelectorAll('[data-filter]'));
+        var cards = Array.from(grid.querySelectorAll('.portfolio-item'));
+        var empty = document.getElementById('portfolio-empty');
+        var status = document.getElementById('portfolio-status');
+
+        function applyFilter(button, animate) {
+            var filter = button.getAttribute('data-filter');
+            var count = 0;
+            buttons.forEach(function (item) {
+                item.setAttribute('aria-pressed', String(item === button));
+            });
+            cards.forEach(function (card) {
+                var categories = card.getAttribute('data-category').trim().split(/\s+/);
+                var show = filter === 'all' || categories.indexOf(filter) !== -1;
+                var wasHidden = card.hidden;
+                card.hidden = !show;
+                card.classList.remove('is-entering');
+                if (show) {
+                    count++;
+                    if (animate && wasHidden) card.classList.add('is-entering');
+                }
+            });
+            empty.hidden = count !== 0;
+            empty.textContent = 'No ' + button.textContent.trim().toLowerCase() + ' projects in the portfolio yet.';
+            status.textContent = button.textContent.trim() + ': ' + count + (count === 1 ? ' project shown.' : ' projects shown.');
+        }
+        function findFilter(category) {
+            return buttons.find(function (button) {
+                return button.getAttribute('data-filter') === category;
+            });
+        }
+        function showGallery() {
+            var header = document.querySelector('header.sticky-top');
+            var section = document.getElementById('portfolio-projects');
+            var offset = header ? header.getBoundingClientRect().height : 0;
+            window.scrollTo(0, Math.max(0, section.getBoundingClientRect().top + window.pageYOffset - offset));
+        }
+        function applyHash(animate) {
+            var hash = window.location.hash;
+            if (hash.indexOf('#portfolio-') !== 0) return false;
+            var button = findFilter(hash.slice('#portfolio-'.length));
+            if (!button) return false;
+            applyFilter(button, animate);
+            return true;
+        }
+        buttons.forEach(function (button) {
+            button.addEventListener('click', function () {
+                applyFilter(button, true);
+                // Keep the URL in sync without moving the viewport.
+                try { window.history.replaceState(null, '', '#portfolio-' + button.getAttribute('data-filter')); } catch (error) {}
+            });
+        });
+        document.querySelectorAll('[data-portfolio-filter]').forEach(function (link) {
+            link.addEventListener('click', function (event) {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+                var category = link.getAttribute('data-portfolio-filter');
+                var button = findFilter(category);
+                if (!button) return;
+                event.preventDefault();
+                applyFilter(button, true);
+                try { window.history.pushState(null, '', '#portfolio-' + category); } catch (error) {}
+                // Bootstrap 4 closes the dropdown through its normal click handler.
+                // Collapse the mobile navbar as well if it is open.
+                var navbar = document.getElementById('navbarSupportedContent');
+                if (window.jQuery && window.jQuery.fn.collapse && navbar.classList.contains('show') && window.innerWidth < 992) {
+                    window.jQuery(navbar).one('hidden.bs.collapse', showGallery).collapse('hide');
+                } else {
+                    window.requestAnimationFrame(showGallery);
+                }
+            });
+        });
+        window.addEventListener('hashchange', function () {
+            if (applyHash(true)) showGallery();
+            else if (!window.location.hash) applyFilter(buttons[0], false);
+        });
+        applyFilter(buttons[0], false);
+        filters.hidden = false;
+        if (applyHash(false)) {
+            if (document.readyState === 'complete') showGallery();
+            else window.addEventListener('load', showGallery, { once: true });
+        }
+    })();
+    </script>
 </body>
 </html>
