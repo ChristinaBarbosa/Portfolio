@@ -66,7 +66,7 @@
 }
 
 /* breakpoint and up - mega dropdown styles */
-@media screen and (min-width: 1000px) {
+@media screen and (min-width: 992px) {
   
   /* remove the padding from the navbar so the dropdown hover state is not broken */
 .navbar {
@@ -85,7 +85,7 @@
     margin-right: auto;    
     margin-left: auto;    
     max-width: 100%;    
-    min-width: 1000px;
+    min-width: 0;
 }
 
 /* makes the dropdown full width  */
@@ -593,7 +593,7 @@ button:hover {
     color: #3c3c3c;
     text-decoration: underline;
 }
-@media screen and (min-width: 1000px) {
+@media screen and (min-width: 992px) {
     #main-bar .dropdown-menu.show {
         visibility: visible;
         opacity: 1;
@@ -608,3 +608,86 @@ button:hover {
         overflow-y: auto;
     }
 }
+
+/* Responsive width / horizontal overflow fix */
+/* The viewport must not scroll sideways. Clip the body without creating
+   a second scroll container, so sticky and fixed navigation still work. */
+html { overflow-x: hidden; }
+@supports (overflow: clip) {
+    html { overflow-x: clip; }
+    body { overflow-x: clip; }
+}
+#main-bar {
+    left: 0;
+    right: 0;
+    min-width: 0;
+    max-width: 100%;
+}
+#main-bar .navbar-collapse { min-width: 0; }
+#main-bar .dropdown-menu { max-width: 100%; }
+#main-bar .dropdown-menu .nav-link,
+#main-bar .portfolio-menu-category { overflow-wrap: anywhere; }
+
+
+/* Dark portfolio palette — keep artwork and photographs in their original colors. */
+:root {
+    color-scheme: dark;
+    --portfolio-bg: #000000;
+    --portfolio-panel: #151515;
+    --portfolio-panel-raised: #222222;
+    --portfolio-text: #f2f2f2;
+    --portfolio-muted: #c5c5c5;
+    --portfolio-accent: #ff9d4a;
+    --portfolio-border: #505050;
+}
+html, body { background-color: var(--portfolio-bg); color: var(--portfolio-text); }
+header.bkg-light-grey { background-color: var(--portfolio-bg); }
+.bkg-light, .bg-white { background-color: var(--portfolio-bg) !important; color: var(--portfolio-text); }
+.bkg-light-grey, .bg-light { background-color: var(--portfolio-panel) !important; color: var(--portfolio-text); }
+.bkg-medium-grey { background-color: var(--portfolio-panel-raised); color: var(--portfolio-text); }
+.bkg-dark-grey, .bg-dark { background-color: #101010 !important; color: var(--portfolio-text); }
+.bkg-hero { background-color: rgba(12, 12, 12, .88); color: var(--portfolio-text); }
+.dark-grey, .light-grey, .medium-grey, .text-dark, .text-black, .text-body { color: var(--portfolio-text) !important; }
+.text-muted, .text-secondary, .copyright { color: var(--portfolio-muted) !important; }
+.primary, .link-primary, a.link-primary:hover, a.link-primary:focus { color: var(--portfolio-accent); }
+.secondary { color: #b6b5ff; }
+.accent { color: #87dce5; }
+.mme { color: #f2a5cf; }
+.learn { color: #79caff; }
+.camp { color: #ffa45f; }
+a { color: var(--portfolio-accent); }
+a:hover, a:focus { color: #ffc28c; }
+.link-secondary, .link-dark-grey, .link-content-wrapper,
+.link-secondary:hover, .link-dark-grey:hover, .link-content-wrapper:hover { color: var(--portfolio-text); }
+/* Preserve the light project-specific accent panels, with dark copy. */
+.bkg-primary-light, .bkg-secondary-light, .bkg-accent-light { color: #202020; }
+.bkg-primary-light .dark-grey, .bkg-secondary-light .dark-grey, .bkg-accent-light .dark-grey,
+.bkg-primary-light .text-dark, .bkg-secondary-light .text-dark, .bkg-accent-light .text-dark { color: #202020 !important; }
+.bkg-primary-light a, .bkg-secondary-light a, .bkg-accent-light a { color: #783600; }
+/* Navbar and dropdown, including keyboard and mobile states. */
+#main-bar, .navbar-light, .navbar-dark { background-color: var(--portfolio-bg) !important; }
+.navbar .dropdown-menu, #main-bar .dropdown-menu { background-color: #000000 !important; color: var(--portfolio-text); border: 1px solid #000000 !important; box-shadow: none; }
+#main-bar .nav-link, .navbar .nav-link { color: var(--portfolio-muted) !important; }
+#main-bar .nav-link:hover, #main-bar .nav-link:focus,
+.navbar-nav li a:hover, .navbar-nav li a:focus { color: #ffffff !important; }
+#main-bar .portfolio-menu-category, #main-bar .portfolio-menu-category:hover,
+#main-bar .portfolio-menu-category:focus { color: var(--portfolio-text) !important; }
+#main-bar .navbar-toggler { border-color: #777; }
+/* Make the original dark-on-light brand mark suitable for a black navbar. */
+#main-bar .main-logo img { filter: invert(1) grayscale(1); }
+/* Support project pages that still use Bootstrap's navbar-light class. */
+#main-bar.navbar-light .navbar-toggler-icon { filter: invert(1); }
+.dropdown-item { color: var(--portfolio-text); }
+.dropdown-item:hover, .dropdown-item:focus { background-color: var(--portfolio-panel-raised); color: #fff; }
+/* Shared controls and panels */
+.card, .card-header, #accordion { background-color: var(--portfolio-panel); color: var(--portfolio-text); border-color: var(--portfolio-border) !important; }
+.form-control { background-color: var(--portfolio-panel); color: var(--portfolio-text); border-color: var(--portfolio-border); }
+.form-control:focus { background-color: var(--portfolio-panel-raised); color: #fff; border-color: var(--portfolio-accent); }
+.form-control::placeholder { color: var(--portfolio-muted); }
+.btn-primary, .btn-primary:visited, .btn-primary:active, .btn-primary:focus,
+.btn-primary:focus-visible, .btn-primary:focus-within, .btn-primary-outline:hover { background-color: var(--portfolio-accent); border-color: var(--portfolio-accent); color: #151515 !important; }
+.btn-primary:hover, .btn-primary-outline { background-color: var(--portfolio-panel); border-color: var(--portfolio-accent); color: var(--portfolio-accent) !important; }
+.btn-secondary, .btn-secondary:hover, .btn-secondary-outline, .btn-secondary-outline:hover { background-color: #343365; border-color: #a7a6ee; color: #f2f2ff !important; }
+.btn-dark-grey, .btn-dark-grey:hover, .btn-dark-grey-outline, .btn-dark-grey-outline:hover { background-color: var(--portfolio-panel-raised); border-color: #999; color: #fff !important; }
+.scroll-arrow { background-color: #000000; color: var(--portfolio-accent); border-bottom-color: #000000; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--portfolio-accent); outline-offset: 3px; }
